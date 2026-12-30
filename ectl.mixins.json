@@ -1,0 +1,2 @@
+{"required":true,"package":"dev.ectl.mixin","compatibilityLevel":"JAVA_25",
+ "client":["GlowMixin","SkyMixin"],"injectors":{"defaultRequire":1}}
